@@ -21,12 +21,12 @@ git clone https://github.com/appsecjay/docksec-suite.git
 cd docksec-suite
 chmod +x docksec.sh
 
----
-## Install required tools:
-Docker
-Trivy
-Dockle
-jq
+## ---
+## ## Install required tools:
+> > 1. * Docker
+> > 1. * Trivy
+> > 1. * Dockle
+> > 1. * jq
 
 ---
 ## ✔ Code Style Rules
