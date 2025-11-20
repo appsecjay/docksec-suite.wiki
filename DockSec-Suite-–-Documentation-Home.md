@@ -21,17 +21,18 @@ git clone https://github.com/appsecjay/docksec-suite.git
 cd docksec-suite
 chmod +x docksec.sh
 
-Install required tools:
+## Install required tools:
 Docker
 Trivy
 Dockle
 jq
-✔ Code Style Rules
+
+## ✔ Code Style Rules
 All shell scripts must pass ShellCheck (automatically checked by GitHub Actions).
 Use set -euo pipefail in all Bash scripts.
 Prefer portable POSIX-compliant shell syntax where possible.
 Avoid pushing generated files (reports, logs, CSV, JSON).
-🔀 Pull Request Process
+## 🔀 Pull Request Process
 Fork the repository
 Create a new branch:
 git checkout -b feature/your-feature
@@ -39,7 +40,7 @@ Commit your changes with descriptive messages
 Push and open a Pull Request
 Ensure all GitHub CI checks pass
 Maintainer will review and merge
-🗂 Repository Structure
+## 🗂 Repository Structure
 docksec-suite/
 │
 ├── docksec.sh                # main engine
@@ -48,13 +49,13 @@ docksec-suite/
 ├── CONTRIBUTING.md           # this file
 ├── LICENSE
 └── .github/workflows/        # CI pipelines
-📬 Contact
+## 📬 Contact
 For major issues or ideas, please open a GitHub issue.
 Maintainer: Armors Security (Champa)
 
 ---
 
-# ✅ 5. BONUS: Auto-generated HTML Dashboard (optional but powerful)
+##  ✅ 5. BONUS: Auto-generated HTML Dashboard (optional but powerful)
 
 Create this script:
 
