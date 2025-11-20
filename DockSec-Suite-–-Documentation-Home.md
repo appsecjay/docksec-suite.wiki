@@ -21,12 +21,14 @@ git clone https://github.com/appsecjay/docksec-suite.git
 cd docksec-suite
 chmod +x docksec.sh
 
+---
 ## Install required tools:
 Docker
 Trivy
 Dockle
 jq
 
+---
 ## ✔ Code Style Rules
 All shell scripts must pass ShellCheck (automatically checked by GitHub Actions).
 Use set -euo pipefail in all Bash scripts.
